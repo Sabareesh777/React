@@ -26,7 +26,7 @@ function Projects() {
   return (
     <section
       id="projects"
-      className="py-20 px-6 bg-gray-900"
+      className="py-20 px-6 bg-zinc-600"
     >
       <SectionTitle
         title="My Projects"

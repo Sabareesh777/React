@@ -5,7 +5,7 @@ function Skills() {
   return (
     <section
       id="skills"
-      className="py-20 px-6 bg-gray-950 text-white"
+      className="py-20 px-6 bg-zinc-700 text-white"
     >
       <SectionTitle
         title="My Skills"
@@ -16,7 +16,7 @@ function Skills() {
         {skills.map((skill) => (
           <div
             key={skill}
-            className="bg-gray-800 text-white px-6 py-3 rounded-lg"
+            className="bg-black text-white px-6 py-3 rounded-lg"
           >
             {skill}
           </div>

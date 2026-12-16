@@ -4,7 +4,7 @@ function About() {
   return (
     <section
       id="about"
-      className="py-20 px-6 bg-gray-900 text-white"
+      className="py-20 px-6 bg-zinc-800 text-white"
     >
       <SectionTitle
         title="About Me"

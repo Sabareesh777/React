@@ -8,6 +8,7 @@ import About from './section/About'
 import SectionTitle from './components/SectionTitle'
 import Skills from './section/Skills'
 import Projects from './section/Projects'
+import Contact from './section/Contact'
 
 function App() {
   return(
@@ -17,6 +18,7 @@ function App() {
     <About />
     <Skills />
     <Projects />
+    <Contact />
     </>
   )
 }

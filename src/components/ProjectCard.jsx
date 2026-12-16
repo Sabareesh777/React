@@ -1,7 +1,7 @@
 
 function ProjectCard({ title, description, technologies }) {
   return (
-    <div className="bg-gray-800 p-6 rounded-xl">
+    <div className="bg-zinc-900 p-6 rounded-xl">
       <h3 className="text-2xl font-bold text-white mb-3">
         {title}
       </h3>
@@ -12,7 +12,7 @@ function ProjectCard({ title, description, technologies }) {
         {technologies.map((tech) => (
           <span
             key={tech}
-            className="bg-gray-700 text-blue-300 px-3 py-1 rounded-full text-sm"
+            className="bg-white text-red-700 px-3 py-1 rounded-full text-sm font-semibold"
           >
             {tech}
           </span>
