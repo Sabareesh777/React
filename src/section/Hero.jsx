@@ -1,4 +1,4 @@
-
+import { Link } from 'react-router-dom'
 function Hero() {
   return (
     <section
@@ -20,18 +20,12 @@ function Hero() {
         Currently exploring React and modern web technologies.
       </p>
       <div className="flex flex-wrap justify-center gap-4">
-        <a
-          href="#projects"
-          className="bg-sky-300  text-white px-6 py-3 rounded-lg "
-        >
+        <Link to="/projects">
           View Projects
-        </a>
-        <a
-          href="#contact"
-          className="border-3 border-white px-6 py-3 rounded-lg  text-white"
-        >
+        </Link>
+        <Link to="/contact">
           Contact Me
-        </a>
+        </Link>
       </div>
     </section>
   )
