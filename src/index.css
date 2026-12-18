@@ -1,1 +1,68 @@
 @import "tailwindcss";
+@plugin "daisyui" {
+  themes: light --default, dark --prefersdark;
+}
+
+[data-theme="light"] .bg-zinc-950 {
+  background-color: #ffffff !important;
+}
+[data-theme="light"] .bg-zinc-900 {
+  background-color: #f4f4f5 !important;
+}
+[data-theme="light"] .bg-zinc-800 {
+  background-color: #e4e4e7 !important;
+}
+[data-theme="light"] .bg-zinc-700 {
+  background-color: #f4f4f5 !important;
+}
+[data-theme="light"] .bg-zinc-600 {
+  background-color: #e4e4e7 !important;
+}
+[data-theme="light"] .text-white {
+  color: #18181b !important;
+}
+[data-theme="light"] .text-gray-300 {
+  color: #3f3f46 !important;
+}
+[data-theme="light"] .text-gray-400 {
+  color: #52525b !important;
+}
+[data-theme="light"] .text-zinc-400 {
+  color: #52525b !important;
+}
+[data-theme="light"] .bg-black {
+  background-color: #d4d4d8 !important;
+}
+[data-theme="light"] .bg-black.text-white {
+  color: #18181b !important;
+}
+[data-theme="light"] .main-navbar {
+  background-color: #18181b !important;
+  color: #ffffff !important;
+}
+[data-theme="light"] .main-navbar a,
+[data-theme="light"] .main-navbar h2 {
+  color: #ffffff !important;
+}
+[data-theme="light"] .text-zinc-100 {
+  color: #27272a !important;
+}
+[data-theme="light"] label {
+  color: #3f3f46 !important;
+}
+[data-theme="light"] input,
+[data-theme="light"] textarea {
+  color: #18181b !important;
+  background-color: #f4f4f5 !important;
+  border-color: #a1a1aa !important;
+}
+[data-theme="light"] input::placeholder,
+[data-theme="light"] textarea::placeholder {
+  color: #71717a !important;
+}
+[data-theme="light"] .text-red-400 {
+  color: #dc2626 !important;
+}
+[data-theme="light"] .text-green-400 {
+  color: #15803d !important;
+}

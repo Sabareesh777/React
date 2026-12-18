@@ -1,5 +1,7 @@
 import { useState } from 'react'
 import { Routes, Route } from 'react-router-dom'
+import { useContext } from 'react'
+import { ThemeContext } from './context/ThemeContext'
 import heroImg from './assets/hero.png'
 import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
@@ -13,8 +15,10 @@ import Contact from './section/Contact'
 import ProjectDetails from './pages/ProjectDetails'
 
 function App() {
+  const { theme } = useContext(ThemeContext)
   return (
     <>
+      <div data-theme={theme}>
       <Navbar />
       <Routes>
         <Route path="/" element={<Hero />} />
@@ -34,6 +38,7 @@ function App() {
         />
         <Route path="/contact" element={<Contact />} />
       </Routes>
+      </div>
     </>
   )
 }
