@@ -12,7 +12,7 @@ function ProjectCard({ title, description, technologies }) {
         {technologies.map((tech) => (
           <span
             key={tech}
-            className="bg-white text-red-700 px-3 py-1 rounded-full text-sm font-semibold"
+            className="bg-white text-zinc-800 px-3 py-1 rounded-full text-sm font-semibold"
           >
             {tech}
           </span>

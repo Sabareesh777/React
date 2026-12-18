@@ -127,7 +127,7 @@ function Contact() {
 
         <button
           type="submit"
-          className="w-full bg-zinc-100 text-zinc-950 py-3 rounded-lg font-semibold"
+          className="w-full bg-sky-400 text-zinc-950 py-3 rounded-lg font-semibold"
         >
           Send Message
         </button>

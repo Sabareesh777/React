@@ -7,15 +7,15 @@ function Projects() {
   return (
     <section
       id="projects"
-      className="py-20 px-6 bg-zinc-600"
+      className="min-h-screen py-20 px-6 bg-zinc-600"
     >
       <SectionTitle
         title="My Projects"
         subtitle="Some things I've built"
       />
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div className="grid gap-6">
         {projects.map((project) => (
-          <div key={project.id}>
+          <div key={project.id} className="flex flex-col h-full bg-zinc-900 rounded-xl p-6 shadow-md">
           <ProjectCard
             key={project.id}
             title={project.title}
@@ -24,7 +24,7 @@ function Projects() {
           />
           <Link
               to={`/projects/${project.id}`}
-              className="inline-block mt-3 text-white underline"
+              className="flex items-center justify-center px-4 py-2 rounded-lg text-sm font-medium bg-sky-400 text-zinc-900 "
             >
               View Details
             </Link>

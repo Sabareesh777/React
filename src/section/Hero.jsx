@@ -20,10 +20,10 @@ function Hero() {
         Currently exploring React and modern web technologies.
       </p>
       <div className="flex flex-wrap justify-center gap-4">
-        <Link to="/projects">
+        <Link to="/projects" className="px-6 py-3 rounded-lg font-medium bg-sky-400 text-zinc-950">
           View Projects
         </Link>
-        <Link to="/contact">
+        <Link to="/contact" className="px-6 py-3 rounded-lg font-medium bg-sky-400 text-zinc-950">
           Contact Me
         </Link>
       </div>
